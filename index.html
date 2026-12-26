@@ -62,7 +62,7 @@ h1{color:var(--ink)}.lead{display:block;font-size:1.4rem;color:var(--gold)}h1 .s
 </header>
 
 <h2>ابدأ بالتسبيح</h2>
-<p class="note c">اضغط على الذكر للعد، وعند 100 تنتقل للتالي. مجموعك: <b id="total">0</b></p>
+<p class="note c">اضغط على الذكر للعد، وعند 50 تنتقل للتالي. مجموعك: <b id="total">0</b></p>
 <div id="list"></div>
 <p class="c" id="done" aria-live="polite"></p>
 <button class="btn" id="reset">تصفير العدادات</button>
@@ -98,12 +98,12 @@ h1{color:var(--ink)}.lead{display:block;font-size:1.4rem;color:var(--gold)}h1 .s
 <a class="btn" id="share" target="_blank" rel="noopener">انشرها على واتساب ولك الأجر</a>
 </main>
 <script>
-const list=["اللهم اغفر له","اللهم ارحمه","اللهم اعف عنه","اللهم ارفع درجاته","سبحان الله","الحمد لله","لا إله إلا الله","الله أكبر","أستغفر الله","سبحان الله وبحمده","سبحان الله العظيم","لا حول ولا قوة إلا بالله","اللهم صل وسلم على نبينا محمد"],G=100;
+const list=["اللهم اغفر له","اللهم ارحمه","اللهم اعف عنه","اللهم ارفع درجاته","سبحان الله","الحمد لله","لا إله إلا الله","الله أكبر","أستغفر الله","سبحان الله وبحمده","سبحان الله العظيم","لا حول ولا قوة إلا بالله","اللهم صل وسلم على نبينا محمد"],G=50;
 const $=id=>document.getElementById(id);
 let s={c:[],total:0},sure=0;
 try{s=JSON.parse(localStorage.getItem("tasbih3"))||s}catch(e){}
 const cards=list.map((t,i)=>{const b=document.createElement("button");b.className="card";b.innerHTML="<span>"+t+"</span><i><em></em></i>";b.onclick=()=>tap(i);$("list").append(b);return b});
-function show(){cards.forEach((b,i)=>{const n=s.c[i]||0;b.style.setProperty("--p",n);b.classList.toggle("ok",n>=G);b.querySelector("em").textContent=n>=G?"✓":n+"/"+G});$("total").textContent=s.total;$("done").textContent=list.every((t,i)=>s.c[i]>=G)?"أتممت الأذكار، تقبل الله منك":"";try{localStorage.setItem("tasbih3",JSON.stringify(s))}catch(e){}}
+function show(){cards.forEach((b,i)=>{const n=s.c[i]||0;b.style.setProperty("--p",n/G*100);b.classList.toggle("ok",n>=G);b.querySelector("em").textContent=n>=G?"✓":n+"/"+G});$("total").textContent=s.total;$("done").textContent=list.every((t,i)=>s.c[i]>=G)?"أتممت الأذكار، تقبل الله منك":"";try{localStorage.setItem("tasbih3",JSON.stringify(s))}catch(e){}}
 function tap(i){if((s.c[i]||0)>=G)return;s.c[i]=(s.c[i]||0)+1;s.total++;const end=s.c[i]>=G;navigator.vibrate&&navigator.vibrate(end?[80,60,80]:20);show();if(end&&cards[i+1])cards[i+1].scrollIntoView({behavior:"smooth",block:"center"})}
 $("reset").onclick=()=>{if(!sure){sure=1;$("reset").textContent="اضغط مرة أخرى للتأكيد";setTimeout(()=>{sure=0;$("reset").textContent="تصفير العدادات"},3000);return}sure=0;s={c:[],total:0};$("reset").textContent="تصفير العدادات";show()};
 $("share").href="https://wa.me/?text="+encodeURIComponent("صدقة جارية على روح كمال سعيد تهامي\n"+location.href);
