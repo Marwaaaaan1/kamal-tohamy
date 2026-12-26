@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>صدقة جارية</title>
+<meta name="claude:search" content="صفحة عربية صدقة جارية للمتوفى: أدعية للميت من القرآن والسنة، وأذكار، ومسبحة إلكترونية بعداد. تعمل على الموبايل والكمبيوتر.">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;color-scheme:light;--bg:#eef4f2;--card:#fff;--ink:#14302c;--soft:#4d6661;--acc:#0f6b5c;--gold:#9a7424;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0d1f1c;--card:#15302b;--ink:#e8f2ee;--soft:#a3bdb6;--acc:#4fbfa6;--gold:#dcb865}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0d1f1c;--card:#15302b;--ink:#e8f2ee;--soft:#a3bdb6;--acc:#4fbfa6;--gold:#dcb865}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.2rem/2 Amiri,"Traditional Arabic",serif}
+main{max-width:40rem;margin:auto;padding:1.5rem 1rem 3rem}
+header{text-align:center}h1{font-size:2rem;margin:.3rem 0;color:var(--gold)}
+h2{color:var(--acc);margin:2.5rem 0 .5rem;font-size:1.5rem}
+p.note{color:var(--soft);margin:.2rem 0}
+#tasbih{text-align:center;background:var(--card);border-radius:1.5rem;padding:1.2rem;margin-top:1.5rem}
+select{width:100%;font:inherit;padding:.3rem .6rem;border-radius:.6rem;border:1px solid var(--acc);background:var(--card);color:var(--ink)}
+#bead{width:11rem;height:11rem;border-radius:50%;border:.6rem dotted var(--gold);background:var(--acc);color:var(--bg);font:700 3.5rem Amiri,serif;margin:1.2rem 0 .5rem;cursor:pointer;touch-action:manipulation;user-select:none}
+#bead:active{transform:scale(.96)}
+button:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+#reset{font:inherit;background:none;border:0;color:var(--soft);text-decoration:underline;cursor:pointer}
+ul{list-style:none;padding:0;margin:0}
+li{padding:1rem 0;border-bottom:1px solid color-mix(in srgb,var(--gold) 40%,transparent);font-size:1.35rem}
+small{display:block;color:var(--soft);font-size:.95rem}
+
+/* new look */
+:root{--bg:#f3f1f8;--ink:#221d3b;--soft:#625c7d;--acc:#4b3f8f;--gold:#946c1c}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14112a;--card:#201c3d;--ink:#eeebfa;--soft:#b3adce;--acc:#a99cf0;--gold:#e0bc68}}
+:root[data-theme="dark"]{--bg:#14112a;--card:#201c3d;--ink:#eeebfa;--soft:#b3adce;--acc:#a99cf0;--gold:#e0bc68}
+.sep{display:flex;align-items:center;gap:.8rem;color:var(--gold);font-size:1.8rem;margin:.4rem 2rem}
+.sep::before,.sep::after{content:"";flex:1;height:2px;background:linear-gradient(to var(--d,left),var(--gold),transparent)}
+.sep::before{--d:right}
+#tasbih{border-top:4px solid var(--gold);border-radius:6rem 6rem 1.2rem 1.2rem;padding-top:2.5rem}
+#bead{width:13rem;height:13rem;border:0;padding:.8rem;background:conic-gradient(var(--gold) calc(var(--p,0)*1%),color-mix(in srgb,var(--acc) 22%,transparent) 0);display:block;margin:1.2rem auto .5rem;color:var(--ink)}
+#bead span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--card);box-shadow:inset 0 0 0 2px var(--acc)}
+h2{text-align:center}
+li{background:var(--card);border:0;border-inline-start:4px solid var(--gold);border-radius:.6rem;padding:1rem;margin-bottom:.8rem}
+
+/* dark premium: one look in light and dark */
+:root,:root:not([data-theme="light"]),:root[data-theme="dark"]{color-scheme:dark;--bg:#0a1a17;--card:#112621;--ink:#f3ead3;--soft:#bcb294;--acc:#c9a24d;--gold:#d8b25a}
+header{background:var(--card);border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:5px;border-radius:12rem 12rem 1rem 1rem;padding:3rem 1rem 1.2rem;margin-top:.5rem}
+h1{color:var(--ink)}.lead{display:block;font-size:1.4rem;color:var(--gold)}h1 .sep{font-size:1.1rem}
+.c{text-align:center}
+.card{display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%;margin:0 0 .8rem;padding:1rem;background:var(--card);color:var(--ink);border:1px solid var(--gold);border-radius:1.2rem;font:700 1.4rem Amiri,serif;text-align:start;cursor:pointer;touch-action:manipulation;user-select:none}
+.card i{flex:none;width:5rem;height:5rem;border-radius:50%;padding:.4rem;background:conic-gradient(var(--gold) calc(var(--p)*1%),#2c4a40 0)}
+.card em{display:grid;place-items:center;height:100%;border-radius:50%;background:var(--card);font-style:normal;font-size:1rem}
+.card.ok{opacity:.65}
+.btn{display:block;width:100%;margin:.8rem 0;padding:.7rem;border-radius:2rem;border:1px solid var(--gold);background:var(--card);color:var(--gold);font:700 1.2rem Amiri,serif;text-align:center;text-decoration:none;cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1 id="name"><span class="lead">صدقة جارية على روح</span><span class="sep" aria-hidden="true">✦</span>كمال سعيد تهامي</h1>
+<div class="sep" aria-hidden="true">۞</div>
+<p>اللهم ارحمه واغفر له واجعل قبره روضة من رياض الجنة</p>
+<p class="note">إنا لله وإنا إليه راجعون<br>لا حول ولا قوة إلّا باللّه العلي العظيم<br>إنَّ لله ما أخذ، وله ما أعطى، وكلٌّ عنده بأجلٍ مُسمّى، فلتصبر ولتحتسب</p>
+</header>
+
+<h2>ابدأ بالتسبيح</h2>
+<p class="note c">اضغط على الذكر للعد، وعند 100 تنتقل للتالي. مجموعك: <b id="total">0</b></p>
+<div id="list"></div>
+<p class="c" id="done" aria-live="polite"></p>
+<button class="btn" id="reset">تصفير العدادات</button>
+
+<h2>أدعية للمتوفى من السنة</h2>
+<ul>
+<li>اللهم اغفر له وارحمه، وعافه واعف عنه، وأكرم نزله، ووسع مدخله، واغسله بالماء والثلج والبرد، ونقّه من الخطايا كما نقّيت الثوب الأبيض من الدنس، وأبدله دارًا خيرًا من داره، وأهلًا خيرًا من أهله، وزوجًا خيرًا من زوجه، وأدخله الجنة، وأعذه من عذاب القبر ومن عذاب النار.<small>رواه مسلم</small></li>
+<li>اللهم اغفر لحينا وميتنا، وشاهدنا وغائبنا، وصغيرنا وكبيرنا، وذكرنا وأنثانا. اللهم من أحييته منا فأحيه على الإسلام، ومن توفيته منا فتوفه على الإيمان.<small>رواه أبو داود والترمذي</small></li>
+<li>اللهم اغفر له، وارفع درجته في المهديين، واخلفه في عقبه في الغابرين، واغفر لنا وله يا رب العالمين، وافسح له في قبره، ونوّر له فيه.<small>رواه مسلم</small></li>
+</ul>
+
+<h2>أدعية من القرآن</h2>
+<ul>
+<li>﴿رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ﴾<small>الحشر: 10</small></li>
+<li>﴿رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ﴾<small>إبراهيم: 41</small></li>
+<li>﴿رَبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَن دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ﴾<small>نوح: 28</small></li>
+</ul>
+
+<h2>أدعية عامة</h2>
+<ul>
+<li>اللهم اجعل قبره روضة من رياض الجنة، ولا تجعله حفرة من حفر النار.</li>
+<li>اللهم آنس وحشته، وارحم غربته، وثبته عند السؤال.</li>
+<li>اللهم إن كان محسنًا فزد في إحسانه، وإن كان مسيئًا فتجاوز عن سيئاته.</li>
+<li>اللهم أدخله الجنة بغير حساب ولا سابقة عذاب.</li>
+<li>اللهم ارزقه الفردوس الأعلى، واجمعنا به في جنات النعيم.</li>
+<li>اللهم ألهم أهله الصبر والسلوان، واجبر كسر قلوبهم.</li>
+</ul>
+<h2>سورة الفاتحة</h2>
+<ul><li>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ۝ الرَّحْمَٰنِ الرَّحِيمِ ۝ مَالِكِ يَوْمِ الدِّينِ ۝ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ۝ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ۝ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ</li></ul>
+<h2>سورة يس</h2>
+<p class="note c">استمع بصوت الشيخ مشاري راشد العفاسي</p>
+<audio controls preload="none" style="width:100%" src="https://server8.mp3quran.net/afs/036.mp3" aria-label="تلاوة سورة يس"></audio>
+<a class="btn" id="share" target="_blank" rel="noopener">انشرها على واتساب ولك الأجر</a>
+</main>
+<script>
+const list=["اللهم اغفر له","اللهم ارحمه","اللهم اعف عنه","اللهم ارفع درجاته","سبحان الله","الحمد لله","لا إله إلا الله","الله أكبر","أستغفر الله","سبحان الله وبحمده","سبحان الله العظيم","لا حول ولا قوة إلا بالله","اللهم صل وسلم على نبينا محمد"],G=100;
+const $=id=>document.getElementById(id);
+let s={c:[],total:0},sure=0;
+try{s=JSON.parse(localStorage.getItem("tasbih3"))||s}catch(e){}
+const cards=list.map((t,i)=>{const b=document.createElement("button");b.className="card";b.innerHTML="<span>"+t+"</span><i><em></em></i>";b.onclick=()=>tap(i);$("list").append(b);return b});
+function show(){cards.forEach((b,i)=>{const n=s.c[i]||0;b.style.setProperty("--p",n);b.classList.toggle("ok",n>=G);b.querySelector("em").textContent=n>=G?"✓":n+"/"+G});$("total").textContent=s.total;$("done").textContent=list.every((t,i)=>s.c[i]>=G)?"أتممت الأذكار، تقبل الله منك":"";try{localStorage.setItem("tasbih3",JSON.stringify(s))}catch(e){}}
+function tap(i){if((s.c[i]||0)>=G)return;s.c[i]=(s.c[i]||0)+1;s.total++;const end=s.c[i]>=G;navigator.vibrate&&navigator.vibrate(end?[80,60,80]:20);show();if(end&&cards[i+1])cards[i+1].scrollIntoView({behavior:"smooth",block:"center"})}
+$("reset").onclick=()=>{if(!sure){sure=1;$("reset").textContent="اضغط مرة أخرى للتأكيد";setTimeout(()=>{sure=0;$("reset").textContent="تصفير العدادات"},3000);return}sure=0;s={c:[],total:0};$("reset").textContent="تصفير العدادات";show()};
+$("share").href="https://wa.me/?text="+encodeURIComponent("صدقة جارية على روح كمال سعيد تهامي\n"+location.href);
+show();
+</script>
+<script data-goatcounter="https://kamal-saeed.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
